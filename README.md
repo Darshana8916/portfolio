@@ -44,7 +44,7 @@
 No build step. Open `index.html` in a browser, or use VS Code **Live Server**.
 
 ## 🌐 Deploy
-- **Netlify:** drag the folder onto [Netlify Drop](https://app.netlify.com/drop)
+- **Netlify:** drag the folder onto [Netlify Drop](darshana-creative-space.netlify.app)
 - **GitHub Pages:** Settings → Pages → Deploy from a branch → `main`
 
 ## 📬 Contact
@@ -52,7 +52,4 @@ Open to entry-level **Software Developer** and **Full Stack Developer** roles.
 📧 darshanadeore8916@gmail.com
 
 <div align="center">
-
-⭐ If you like this portfolio, give the repo a star!
-
 </div>
